@@ -1,0 +1,11 @@
+:root{color-scheme:light dark}
+body{margin:0;font:15px system-ui,sans-serif}
+header{display:flex;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid #8884;flex-wrap:wrap}
+nav{display:flex;gap:6px;flex:1}
+main{max-width:900px;margin:auto;padding:16px}
+input,select,button{font:inherit;padding:7px 10px;border:1px solid #8886;border-radius:6px}
+button{cursor:pointer}button.on{background:#2563eb;color:#fff}
+form{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}
+td,th{text-align:left;padding:8px;border-bottom:1px solid #8883}
+#msg{color:#dc2626;text-align:center;margin:6px}
